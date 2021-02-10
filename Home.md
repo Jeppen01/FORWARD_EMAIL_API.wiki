@@ -9,6 +9,7 @@ To use the solution, there are 2 ways.
 1) Modify the Startup.cs and set the following string parameters manually:
 
 `g_AppSettings.api_user = Configuration["api_user"];
+
 g_AppSettings.DomainName = Configuration["DomainName"];`
 
 Possible solution
