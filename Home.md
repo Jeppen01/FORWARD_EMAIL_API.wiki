@@ -8,9 +8,8 @@ The webservice is described with swagger.
 To use the solution, there are 2 ways. 
 1) Modify the Startup.cs and set the following string parameters manually:
 
-`g_AppSettings.api_user = Configuration["api_user"];
-
-g_AppSettings.DomainName = Configuration["DomainName"];`
+`g_AppSettings.api_user = Configuration["api_user"];`
+`g_AppSettings.DomainName = Configuration["DomainName"];`
 
 Possible solution
 `g_AppSettings.api_user = "njasnjdkjasndkjasd"; //from https://forwardemail.net/en/my-account/security
